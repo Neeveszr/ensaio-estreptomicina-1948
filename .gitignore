@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Artigo original: uso local, o link está em docs/fontes.md
+docs/*.pdf
